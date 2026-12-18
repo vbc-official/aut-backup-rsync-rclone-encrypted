@@ -1,0 +1,17 @@
+{
+  "name": "aut-backup-rsync-rclone-encrypted",
+  "displayName": "Encrypted 3-2-1 Offsite Backups Using Rclone, Restic, and Rsync (Sao lưu 3-2-1 mã hóa từ xa bằng Rclone, Restic và Rsync)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-backup-rsync-rclone-encrypted",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Encrypted 3-2-1 Offsite Backups Using Rclone, Restic, and Rsync | Sao lưu 3-2-1 mã hóa từ xa bằng Rclone, Restic và Rsync - Thiết kế hệ thống sao lưu tự động 3-2-1 mã hóa phía máy",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-backup-rsync-rclone-encrypted (Sao lưu 3-2-1 mã hóa từ xa bằng Rclone, Restic và Rsync) to my current task",
+    "Validate inputs and checklist for aut-backup-rsync-rclone-encrypted"
+  ]
+}
